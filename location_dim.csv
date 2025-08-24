@@ -1,0 +1,255 @@
+iso_code,continent,location
+AGO,Africa,Angola
+YEM,Asia,Yemen
+IMN,Europe,Isle of Man
+CHN,Asia,China
+BLM,North America,Saint Barthelemy
+VEN,South America,Venezuela
+PCN,Oceania,Pitcairn
+NZL,Oceania,New Zealand
+MAF,North America,Saint Martin (French part)
+UKR,Europe,Ukraine
+SEN,Africa,Senegal
+SLV,North America,El Salvador
+EGY,Africa,Egypt
+ARM,Asia,Armenia
+OWID_EUN,,European Union (27)
+BHS,North America,Bahamas
+CHL,South America,Chile
+AUT,Europe,Austria
+OWID_EUR,,Europe
+GNB,Africa,Guinea-Bissau
+BMU,North America,Bermuda
+CUW,North America,Curacao
+CIV,Africa,Cote d'Ivoire
+CYP,Europe,Cyprus
+BDI,Africa,Burundi
+MOZ,Africa,Mozambique
+MNP,Oceania,Northern Mariana Islands
+MLT,Europe,Malta
+BLZ,North America,Belize
+DOM,North America,Dominican Republic
+KGZ,Asia,Kyrgyzstan
+AFG,Asia,Afghanistan
+ZAF,Africa,South Africa
+LBR,Africa,Liberia
+JEY,Europe,Jersey
+GIN,Africa,Guinea
+SWE,Europe,Sweden
+OWID_WLS,Europe,Wales
+OWID_LMC,,Lower-middle-income countries
+NOR,Europe,Norway
+CAN,North America,Canada
+COD,Africa,Democratic Republic of Congo
+GUM,Oceania,Guam
+SLB,Oceania,Solomon Islands
+NGA,Africa,Nigeria
+ISL,Europe,Iceland
+WLF,Oceania,Wallis and Futuna
+BGD,Asia,Bangladesh
+OWID_NAM,,North America
+SYC,Africa,Seychelles
+RUS,Europe,Russia
+BIH,Europe,Bosnia and Herzegovina
+STP,Africa,Sao Tome and Principe
+TUV,Oceania,Tuvalu
+GGY,Europe,Guernsey
+AUS,Oceania,Australia
+PNG,Oceania,Papua New Guinea
+AZE,Asia,Azerbaijan
+LVA,Europe,Latvia
+OWID_UMC,,Upper-middle-income countries
+UGA,Africa,Uganda
+ARG,South America,Argentina
+MLI,Africa,Mali
+URY,South America,Uruguay
+USA,North America,United States
+WSM,Oceania,Samoa
+MNG,Asia,Mongolia
+MYT,Africa,Mayotte
+FJI,Oceania,Fiji
+TCD,Africa,Chad
+PHL,Asia,Philippines
+FLK,South America,Falkland Islands
+GTM,North America,Guatemala
+TKL,Oceania,Tokelau
+MKD,Europe,North Macedonia
+PRY,South America,Paraguay
+ESP,Europe,Spain
+HTI,North America,Haiti
+SHN,Africa,Saint Helena
+KNA,North America,Saint Kitts and Nevis
+MEX,North America,Mexico
+DNK,Europe,Denmark
+GRC,Europe,Greece
+REU,Africa,Reunion
+KAZ,Asia,Kazakhstan
+MSR,North America,Montserrat
+MCO,Europe,Monaco
+BWA,Africa,Botswana
+TON,Oceania,Tonga
+PRK,Asia,North Korea
+TJK,Asia,Tajikistan
+SLE,Africa,Sierra Leone
+VCT,North America,Saint Vincent and the Grenadines
+ABW,North America,Aruba
+GRD,North America,Grenada
+MAC,Asia,Macao
+MTQ,North America,Martinique
+KEN,Africa,Kenya
+BRB,North America,Barbados
+SSD,Africa,South Sudan
+FRA,Europe,France
+MRT,Africa,Mauritania
+GUY,South America,Guyana
+OWID_LIC,,Low-income countries
+DMA,North America,Dominica
+JPN,Asia,Japan
+SVK,Europe,Slovakia
+PRT,Europe,Portugal
+CYM,North America,Cayman Islands
+SVN,Europe,Slovenia
+OWID_KOS,Europe,Kosovo
+MDA,Europe,Moldova
+LKA,Asia,Sri Lanka
+IRQ,Asia,Iraq
+CAF,Africa,Central African Republic
+OWID_HIC,,High-income countries
+ASM,Oceania,American Samoa
+TKM,Asia,Turkmenistan
+UZB,Asia,Uzbekistan
+KOR,Asia,South Korea
+DZA,Africa,Algeria
+OWID_OCE,,Oceania
+NIU,Oceania,Niue
+CZE,Europe,Czechia
+KHM,Asia,Cambodia
+THA,Asia,Thailand
+TGO,Africa,Togo
+GMB,Africa,Gambia
+GEO,Asia,Georgia
+HRV,Europe,Croatia
+SOM,Africa,Somalia
+CMR,Africa,Cameroon
+ECU,South America,Ecuador
+FSM,Oceania,Micronesia (country)
+SAU,Asia,Saudi Arabia
+LAO,Asia,Laos
+SUR,South America,Suriname
+SMR,Europe,San Marino
+BEN,Africa,Benin
+OWID_SCT,Europe,Scotland
+BRN,Asia,Brunei
+HKG,Asia,Hong Kong
+KIR,Oceania,Kiribati
+CRI,North America,Costa Rica
+QAT,Asia,Qatar
+ISR,Asia,Israel
+MYS,Asia,Malaysia
+IND,Asia,India
+ATG,North America,Antigua and Barbuda
+TZA,Africa,Tanzania
+ETH,Africa,Ethiopia
+DJI,Africa,Djibouti
+TUR,Asia,Turkey
+BGR,Europe,Bulgaria
+OWID_AFR,,Africa
+IRN,Asia,Iran
+GNQ,Africa,Equatorial Guinea
+VUT,Oceania,Vanuatu
+DEU,Europe,Germany
+ROU,Europe,Romania
+MHL,Oceania,Marshall Islands
+COG,Africa,Congo
+OWID_CYN,Asia,Northern Cyprus
+FRO,Europe,Faroe Islands
+BFA,Africa,Burkina Faso
+MMR,Asia,Myanmar
+BLR,Europe,Belarus
+SYR,Asia,Syria
+GHA,Africa,Ghana
+SWZ,Africa,Eswatini
+RWA,Africa,Rwanda
+AND,Europe,Andorra
+PER,South America,Peru
+MWI,Africa,Malawi
+TUN,Africa,Tunisia
+GRL,North America,Greenland
+SXM,North America,Sint Maarten (Dutch part)
+NER,Africa,Niger
+MDV,Asia,Maldives
+EST,Europe,Estonia
+HND,North America,Honduras
+IDN,Asia,Indonesia
+OWID_ASI,,Asia
+PRI,North America,Puerto Rico
+MUS,Africa,Mauritius
+BOL,South America,Bolivia
+LIE,Europe,Liechtenstein
+GBR,Europe,United Kingdom
+LBY,Africa,Libya
+OWID_WRL,,World
+OWID_ENG,Europe,England
+PAN,North America,Panama
+NPL,Asia,Nepal
+NAM,Africa,Namibia
+NIC,North America,Nicaragua
+NCL,Oceania,New Caledonia
+COK,Oceania,Cook Islands
+BES,North America,Bonaire Sint Eustatius and Saba
+OWID_NIR,Europe,Northern Ireland
+VAT,Europe,Vatican
+PYF,Oceania,French Polynesia
+JOR,Asia,Jordan
+CHE,Europe,Switzerland
+TLS,Asia,East Timor
+ALB,Europe,Albania
+AIA,North America,Anguilla
+NLD,Europe,Netherlands
+SPM,North America,Saint Pierre and Miquelon
+TTO,North America,Trinidad and Tobago
+GAB,Africa,Gabon
+VGB,North America,British Virgin Islands
+POL,Europe,Poland
+SDN,Africa,Sudan
+CUB,North America,Cuba
+TCA,North America,Turks and Caicos Islands
+LTU,Europe,Lithuania
+NRU,Oceania,Nauru
+GUF,South America,French Guiana
+SGP,Asia,Singapore
+GLP,North America,Guadeloupe
+ERI,Africa,Eritrea
+LSO,Africa,Lesotho
+IRL,Europe,Ireland
+COL,South America,Colombia
+CPV,Africa,Cape Verde
+SRB,Europe,Serbia
+ITA,Europe,Italy
+OMN,Asia,Oman
+MDG,Africa,Madagascar
+BHR,Asia,Bahrain
+ZMB,Africa,Zambia
+OWID_SAM,,South America
+LBN,Asia,Lebanon
+JAM,North America,Jamaica
+ZWE,Africa,Zimbabwe
+GIB,Europe,Gibraltar
+MNE,Europe,Montenegro
+BRA,South America,Brazil
+VIR,North America,United States Virgin Islands
+MAR,Africa,Morocco
+PSE,Asia,Palestine
+LCA,North America,Saint Lucia
+KWT,Asia,Kuwait
+FIN,Europe,Finland
+COM,Africa,Comoros
+BEL,Europe,Belgium
+PLW,Oceania,Palau
+VNM,Asia,Vietnam
+HUN,Europe,Hungary
+ARE,Asia,United Arab Emirates
+TWN,Asia,Taiwan
+BTN,Asia,Bhutan
+LUX,Europe,Luxembourg
+PAK,Asia,Pakistan
